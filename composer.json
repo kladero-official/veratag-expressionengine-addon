@@ -1,0 +1,39 @@
+{
+  "name": "kladero/veratag-expressionengine-addon",
+  "description": "vera[tag] for ExpressionEngine synchronizes disclosure data and delivers language-aware AI content disclosures to website visitors.",
+  "type": "library",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "expressionengine",
+    "add-on",
+    "veratag",
+    "kladero",
+    "disclosure",
+    "transparency",
+    "content-labeling"
+  ],
+  "homepage": "https://vera-tag.com",
+  "authors": [
+    {
+      "name": "Kladero GmbH",
+      "homepage": "https://kladero.com",
+      "role": "Developer"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/kladero/veratag-expressionengine-addon/issues",
+    "source": "https://github.com/kladero/veratag-expressionengine-addon"
+  },
+  "require": {
+    "php": ">=8.3.0 <8.4.0",
+    "ext-curl": "*",
+    "ext-json": "*",
+    "ext-openssl": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "VeraTag\\ExpressionEngine\\": "src/php/"
+    }
+  },
+  "extra": {}
+}
