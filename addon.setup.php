@@ -7,7 +7,7 @@ return [
     'author' => 'Kladero GmbH',
     'author_url' => 'https://kladero.com',
     'name' => 'vera[tag]',
-    'description' => 'Language-aware AI content disclosures for ExpressionEngine.',
+    'description' => 'Language-aware AI content disclosures, synchronized with the vera[tag] platform.',
     'version' => '1.0.0',
     'namespace' => 'VeraTag\\ExpressionEngine',
     'settings_exist' => true,

@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "vera[tag] for ExpressionEngine synchronizes disclosure data and delivers language-aware AI content disclosures to website visitors.",
+  "description": "Synchronizes AI content disclosures with the vera[tag] platform and serves language-aware disclosures on ExpressionEngine sites.",
   "engines": {
     "node": "^22.13.0 || >=24.0.0"
   },

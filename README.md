@@ -95,7 +95,7 @@
 
 ### 1. Install the add-on
 
-Download the release ZIP from the [GitHub releases page](https://github.com/kladero/veratag-expressionengine-addon/releases) and extract it in the **public document root** of your site, next to `system/` and `themes/`. The ZIP contains exactly two folders and keeps them in the right places:
+Download the release ZIP from the [GitHub releases page](https://github.com/kladero-official/veratag-expressionengine-addon/releases) and extract it in the **public document root** of your site, next to `system/` and `themes/`. The ZIP contains exactly two folders and keeps them in the right places:
 
 ```text
 system/user/addons/veratag/        # the add-on
@@ -424,7 +424,7 @@ The admin UI includes a compatibility check against the vera[tag] backend. When 
 
 ## Contributing and reporting issues
 
-Source transparency is an important part of vera[tag]. You can inspect the implementation, reproduce the release build, and use this repository to discuss code-level issues or potential improvements. Please [open an issue](https://github.com/kladero/veratag-expressionengine-addon/issues) for bug reports. See [`docs/CHANGELOG.md`](docs/CHANGELOG.md) for release notes.
+Source transparency is an important part of vera[tag]. You can inspect the implementation, reproduce the release build, and use this repository to discuss code-level issues or potential improvements. Please [open an issue](https://github.com/kladero-official/veratag-expressionengine-addon/issues) for bug reports. See [`docs/CHANGELOG.md`](docs/CHANGELOG.md) for release notes.
 
 For a useful report, include your ExpressionEngine, PHP and add-on versions, the affected Control Panel page or feature, and steps to reproduce the problem. **Redact all credentials and personal data.**
 
